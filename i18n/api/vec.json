@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-torblock-summary": "Controła se un indiriso IP el xe blocà cofà nodo de uscita Tor.",
+	"apihelp-torblock-param-ip": "L’indiriso IP da controłar.",
+	"apihelp-torblock-example-1": "Controła se l’indiriso IP 192.0.2.18 el xe blocà cofà nodo de uscita Tor.",
+	"apierror-torblock-badip": "L’indiriso IP $1 no’l xe vàłido."
+}
