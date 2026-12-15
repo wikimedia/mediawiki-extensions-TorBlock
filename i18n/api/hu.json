@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Dj"
+		]
+	},
+	"apihelp-torblock-summary": "Ellenőrizd, hogy egy IP-cím Tor-kilépési csomópontként blokkolva van-e.",
+	"apihelp-torblock-param-ip": "Az ellenőrizendő IP-cím.",
+	"apihelp-torblock-example-1": "Ellenőrizd, hogy a 192.0.2.18 IP-cím Tor-kilépési csomópontként blokkolva van-e.",
+	"apierror-torblock-badip": "A(z) $1 IP-cím érvénytelen."
+}
