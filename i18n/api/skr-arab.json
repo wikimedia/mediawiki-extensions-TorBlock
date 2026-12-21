@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-torblock-summary": "چیک کرو جو IP پتہ Tor ایگزٹ نوڈ دے طور تے بلاک ہے یا کائنی۔",
+	"apihelp-torblock-param-ip": "چیک کرݨ آلا IP پتہ۔",
+	"apihelp-torblock-example-1": "چیک کرو جو IP پتہ 192.0.2.18 Tor ایگزٹ نوڈ دے طور تے بلاک ہے یا کائنی۔",
+	"apierror-torblock-badip": "IP پتہ $1 درست کائنی۔"
+}
