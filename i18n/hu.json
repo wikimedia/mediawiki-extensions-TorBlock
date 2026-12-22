@@ -2,14 +2,16 @@
 	"@metadata": {
 		"authors": [
 			"BáthoryPéter",
-			"Dani"
+			"Dani",
+			"Dj"
 		]
 	},
-	"torblock-desc": "Lehetővé teszi a tor kilépési csomópontokról való szerkesztés blokkolását",
-	"torblock-blocked": "Az IP-címed (<strong>$1</strong>) automatikusan blokkolva lett, mivel tor végpontként azonosítottuk.\nToron keresztül nem lehet szerkeszteni a visszaélések megakadályozása céljából.",
-	"torblock-isexitnode": "A(z) <strong>$1</strong> IP-cím blokkolva van, mivel Tor kilépési csomópont.",
-	"right-torunblocked": "bejelentkezés automatikusan blokkolt torvégpontokról",
-	"tag-tor-description": "Ha ez a címke be van állítva, a szerkesztés egy Tor-csomópontról történt",
-	"tag-tor": "TOR-on keresztüli szerkesztés",
-	"abusefilter-edit-builder-vars-tor-exit-node": "A szerkesztés egy tor-csomópontról készült vagy sem."
+	"torblock-desc": "Lehetővé teszi a Tor-kilépési csomópontokon keresztül történő szerkesztés blokkolását",
+	"torblock-blocked": "Az IP-címedet (<strong>$1</strong>) a rendszer automatikusan Tor-kilépési csomópontként azonosította. A visszaélések megelőzése érdekében a Toron keresztüli szerkesztés blokkolva van.",
+	"torblock-isexitnode": "A(z) <strong>$1</strong> IP-cím Tor-kilépési csomópontként blokkolva van.",
+	"action-torunblocked": "a Tor-kilépési csomópontok automatikus blokkolásának megkerülése",
+	"right-torunblocked": "a Tor-kilépési csomópontok automatikus blokkolásának megkerülése",
+	"tag-tor-description": "Ha ez a címke szerepel, a szerkesztés Tor-kilépési csomóponton keresztül történt.",
+	"tag-tor": "Tor-on keresztül végzett szerkesztés",
+	"abusefilter-edit-builder-vars-tor-exit-node": "A módosítás Tor-kilépési csomóponton keresztül történt-e ($1)"
 }
