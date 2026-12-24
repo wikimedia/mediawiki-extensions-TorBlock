@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"torblock-desc": "Tor ایگزٹ نوڈاں کوں وکی وچ ترمیم توں روکݨ ݙیندا اے",
+	"torblock-blocked": "تہاݙا IP پتہ، <strong>$1</strong>، خودکار طور تے Tor ایگزٹ نوڈ دے طور تے شناخت تھیا اے۔ غلط ورتݨ روکݨ واسطے Tor راہیں ترمیم روکی ڳئی اے۔",
+	"torblock-isexitnode": "IP پتہ <strong>$1</strong> Tor ایگزٹ نوڈ دے طور تے روکیا ڳیا اے۔",
+	"action-torunblocked": "Tor ایگزٹ نوڈاں دیاں خودکار روکاں توں بچو",
+	"right-torunblocked": "Tor ایگزٹ نوڈاں دیاں خودکار روکاں توں بچو",
+	"tag-tor-description": "جے اے ٹیگ مقرر اے، تاں ترمیم Tor ایگزٹ نوڈ توں کیتی ڳئی ہئی۔",
+	"tag-tor": "Tor راہیں کیتی ڳئی",
+	"abusefilter-edit-builder-vars-tor-exit-node": "تبدیلی Tor ایگزٹ نوڈ راہیں کیتی ڳئی ہئی یا نئیں ($1)"
+}
